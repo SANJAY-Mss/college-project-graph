@@ -1,0 +1,6 @@
+pandas
+openpyxl
+pymediainfo
+Pillow
+fpdf2
+matplotlib
